@@ -1,0 +1,6 @@
+{
+  "name": "수학 풀이 오답 위치 체커",
+  "description": "학생의 수학 풀이 이미지를 붙여넣으면 계산 및 논리 오류가 시작된 위치에 밑줄과 체크 표시를 해주고, 제목별로 저장소에 보관할 수 있는 수학 학습 도우미",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
